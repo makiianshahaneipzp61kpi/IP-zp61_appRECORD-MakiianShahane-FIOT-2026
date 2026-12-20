@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Звіти з лабораторних робіт — Лабораторна робота №1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="page">
+
+    <header class="top">
+        <div class="title">
+            <h1>Звіти з лабораторних робіт<br>з дисципліни «Проєктування веб-застосувань»</h1>
+            <p>Виконавець: студентка групи ІП-зп61 Макіян Шагане Артурівна</p>
+        </div>
+        <div><img src="images/profile_pic.jpg" width="80" height="80"></div>
+    </header>
+
+    <nav class="labs" aria-label="Лабораторні роботи">
+        <a href="index.html" class="active">Лабораторна робота №1</a>
+    </nav>
+
+    <div class="layout">
+        <nav class="menu" aria-label="Розділи звіту">
+            <a href="#theme">Тема, мета, місце розташування сайту, звіту</a>
+            <a href="#domain">Опис предметного середовища. Опис бізнес-логіки</a>
+            <a href="#structure">Структура документа</a>
+            <a href="#code-table" class="sub">HTML-код ТАБЛИЦІ</a>
+            <a href="#code-img" class="sub">HTML-код ЗОБРАЖЕННЯ</a>
+            <a href="#code-form" class="sub">HTML-код ФОРМИ</a>
+            <a href="#code-lists" class="sub">HTML-код СПИСКІВ</a>
+            <a href="#mainpage">Головна сторінка WEB-застосунку</a>
+            <a href="#mainpage-code">Код головної сторінки WEB-застосунку</a>
+            <a href="#conclusions">ВИСНОВКИ</a>
+        </nav>
+
+        <main class="content">
+
+            <section id="theme">
+                <h2>Тема, мета, місце розташування сайту та звіту</h2>
+                <h3>Тема</h3>
+                <p>Створення головної сторінки WEB-застосунку «RecipeBox» засобами мови розмітки HTML.</p>
+                <h3>Мета</h3>
+                <p>Описати предметну галузь і бізнес-логіку майбутнього WEB-застосунку, створити його макет у Figma та
+                    реалізувати головну сторінку з використанням заголовків, зображень, таблиць, списків, форм і посилань.</p>
+                <h3>Місце розташування</h3>
+                <ul>
+                    <li><a href="https://github.com/makiianshahaneipzp61kpi/IP-zp61_appWEB-MakiianShahane-FIOT-2026">Репозиторій власного WEB-застосунку</a> </li>
+                    <li><a href="https://makiianshahaneipzp61kpi.github.io/IP-zp61_appWEB-MakiianShahane-FIOT-2026/">WEB-застосунок</a></li>
+                    <li><a href="https://github.com/makiianshahaneipzp61kpi/IP-zp61_appRECORD-MakiianShahane-FIOT-2026">Репозиторій звітного HTML-документа</a></li>
+                    <li><a href="https://makiianshahaneipzp61kpi.github.io/IP-zp61_appWEB-MakiianShahane-FIOT-2026/">Звітний HTML-документ</a></li>
+                </ul>
+            </section>
+
+            <section id="domain">
+                <h2>Опис предметного середовища. Опис бізнес-логіки</h2>
+                <h3>Предметна галузь</h3>
+                <p><strong>Особисте зберігання та пошук кулінарних рецептів.</strong> WEB-застосунок «RecipeBox» дозволяє
+                    користувачеві зберігати власні рецепти, знаходити їх за інгредієнтами та категоріями,
+                    відмічати улюблені та формувати список покупок.</p>
+                <h3>Бізнес-логіка (сценарій)</h3>
+                <ol>
+                    <li>Користувач реєструється або входить в акаунт.</li>
+                    <li>Бачить колекцію своїх рецептів.</li>
+                    <li>Додає рецепт: назва, категорія, час, порції, інгредієнти, кроки, фото.</li>
+                    <li>Шукає рецепт за назвою або інгредієнтом, фільтрує за категорією.</li>
+                    <li>Відкриває рецепт і змінює кількість порцій, інгредієнти перераховуються.</li>
+                    <li>Позначає рецепт як улюблений.</li>
+                    <li>Додає інгредієнти до списку покупок.</li>
+                    <li>Редагує або видаляє рецепт, виходить з акаунту.</li>
+                </ol>
+                <h3>Вимоги</h3>
+                <p><strong>Функціональні:</strong> реєстрація та авторизація; додавання, редагування й видалення рецептів;
+                    пошук і фільтрація; улюблені; перерахунок порцій; список покупок; доступ лише до власних даних.</p>
+                <p><strong>Нефункціональні:</strong> зручність (до 3 кліків), адаптивність, завантаження до 3 секунд,
+                    безпека (хешування паролів), сумісність із сучасними браузерами, надійність збереження даних.</p>
+                <p>Повний опис: <a href="webapp/about.html">сторінка «Про проєкт»</a>.</p>
+            </section>
+
+            <section id="structure">
+                <h2>Структура документа</h2>
+                <p>Будь-який HTML-документ складається з оголошення типу документа та кореневого елемента
+                    <code>&lt;html&gt;</code>, який містить дві частини: <code>&lt;head&gt;</code> (службова інформація:
+                    кодування, заголовок вкладки, стилі) і <code>&lt;body&gt;</code> (вміст, що відображається на сторінці).
+                </p>
+                <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;title&gt;Заголовок вкладки&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Вміст сторінки --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+            </section>
+
+            <section id="code-table">
+                <h2>HTML-код таблиці</h2>
+                <p>Використано теги <code>table</code>, <code>caption</code>, <code>thead</code>, <code>tbody</code>,
+                    <code>tr</code>, <code>th</code>, <code>td</code>.</p>
+                <p>Код не дублюється у звіті, а береться з репозиторію. Фрагмент у файлі <code>index.html</code> репозиторію сайту:</p>
+                <ul><li><a href="https://github.com/makiianshahaneipzp61kpi/IP-zp61_appWEB-MakiianShahane-FIOT-2026/blob/main/index.html#L81-L127" target="_blank">Таблиця (рядки 81–127)</a></li></ul>
+            </section>
+
+            <section id="code-img">
+                <h2>HTML-код зображення</h2>
+                <p>Використано тег <code>img</code> з атрибутами <code>src</code>, <code>alt</code>, <code>width</code>.</p>
+                <p>Код не дублюється у звіті, а береться з репозиторію. Фрагмент у файлі <code>index.html</code> репозиторію сайту:</p>
+                <ul><li><a href="https://github.com/makiianshahaneipzp61kpi/IP-zp61_appWEB-MakiianShahane-FIOT-2026/blob/main/index.html#L26" target="_blank">Банер (тег img) (рядок 26)</a></li><li><a href="https://github.com/makiianshahaneipzp61kpi/IP-zp61_appWEB-MakiianShahane-FIOT-2026/blob/main/index.html#L47-L53" target="_blank">Картка рецепта із зображенням (рядки 47–53)</a></li></ul>
+            </section>
+
+            <section id="code-form">
+                <h2>HTML-код форми</h2>
+                <p>Використано теги <code>form</code>, <code>label</code>, <code>input</code>, <code>select</code>,
+                    <code>textarea</code>, <code>button</code>.</p>
+                <p>Код не дублюється у звіті, а береться з репозиторію. Фрагмент у файлі <code>index.html</code> репозиторію сайту:</p>
+                <ul><li><a href="https://github.com/makiianshahaneipzp61kpi/IP-zp61_appWEB-MakiianShahane-FIOT-2026/blob/main/index.html#L153-L186" target="_blank">Форма (рядки 153–186)</a></li></ul>
+            </section>
+
+            <section id="code-lists">
+                <h2>HTML-код списків та заголовків</h2>
+                <p>Маркований список <code>ul</code>, нумерований список <code>ol</code>, елементи <code>li</code>,
+                    заголовки <code>h1</code>–<code>h3</code>.</p>
+                <p>Код не дублюється у звіті, а береться з репозиторію. Фрагмент у файлі <code>index.html</code> репозиторію сайту:</p>
+                <ul><li><a href="https://github.com/makiianshahaneipzp61kpi/IP-zp61_appWEB-MakiianShahane-FIOT-2026/blob/main/index.html#L130-L149" target="_blank">Заголовки та списки (розділ «Приклад рецепта») (рядки 130–149)</a></li></ul>
+            </section>
+
+            <section id="mainpage">
+                <h2>Головна сторінка WEB-застосунку</h2>
+                <p><a href="https://makiianshahaneipzp61kpi.github.io/IP-zp61_appWEB-MakiianShahane-FIOT-2026/" target="_blank">Відкрити в новій вкладці</a></p>
+                <iframe src="https://makiianshahaneipzp61kpi.github.io/IP-zp61_appWEB-MakiianShahane-FIOT-2026/" title="Головна сторінка RecipeBox"></iframe>
+            </section>
+
+            <section id="mainpage-code">
+                <h2>Код головної сторінки WEB-застосунку</h2>
+                <p><a href="https://github.com/makiianshahaneipzp61kpi/IP-zp61_appWEB-MakiianShahane-FIOT-2026/blob/main/index.html" target="_blank">Відкрити файл на GitHub</a></p>
+            </section>
+
+            <section id="conclusions">
+                <h2>Висновки</h2>
+                <p>У ході лабораторної роботи було обрано предметну галузь «Облік кулінарних рецептів», складено опис
+                    предметного середовища, бізнес-логіки, функціональних і нефункціональних вимог, побудовано use-case
+                    діаграму та створено макет у Figma.</p>
+                <p>За макетом створено головну сторінку WEB-застосунку «RecipeBox» мовою HTML. На ній використано
+                    заголовки різних рівнів, зображення, таблицю, маркований і нумерований списки, форму та посилання
+                    на сторінку з описом предметної галузі. Також було закріплено знання про структуру HTML-документа
+                    та призначення основних тегів.</p>
+            </section>
+
+        </main>
+    </div>
+
+    <div class="questions">
+        <h2>Контрольні питання</h2>
+        <ol>
+            <li><strong>Яка структура HTML-документу?</strong><br>
+                <code>&lt;!DOCTYPE html&gt;</code>, кореневий елемент <code>&lt;html&gt;</code>, у ньому <code>&lt;head&gt;</code>
+                (<code>meta</code>, <code>title</code>, <code>link</code>, <code>style</code>) і <code>&lt;body&gt;</code> із вмістом сторінки.</li>
+            <li><strong>Дати визначення тега.</strong><br>
+                Тег — це елемент розмітки HTML, записаний у кутових дужках, який вказує браузеру, як потрібно
+                оформити або інтерпретувати вміст. Теги бувають парними (відкриваючий і закриваючий) та одинарними.</li>
+            <li><strong>Які теги використовуються при роботі з таблицями?</strong><br>
+                <code>table</code>, <code>caption</code>, <code>thead</code>, <code>tbody</code>, <code>tfoot</code>,
+                <code>tr</code>, <code>th</code>, <code>td</code>, <code>colgroup</code>, <code>col</code>.</li>
+            <li><strong>Які теги використовуються при роботі з зображеннями?</strong><br>
+                <code>img</code> (атрибути <code>src</code>, <code>alt</code>, <code>width</code>, <code>height</code>),
+                <code>figure</code>, <code>figcaption</code>, <code>picture</code>, <code>map</code>, <code>area</code>.</li>
+            <li><strong>Які теги використовуються при роботі зі списками?</strong><br>
+                <code>ul</code> (маркований), <code>ol</code> (нумерований), <code>li</code> (елемент списку),
+                <code>dl</code>, <code>dt</code>, <code>dd</code> (список визначень).</li>
+            <li><strong>Перерахувати засоби опису таблиць в html.</strong><br>
+                Теги <code>table</code>, <code>tr</code>, <code>th</code>, <code>td</code>, <code>caption</code>,
+                <code>thead</code>/<code>tbody</code>/<code>tfoot</code>, <code>colgroup</code>/<code>col</code>;
+                атрибути <code>colspan</code> і <code>rowspan</code> для об'єднання комірок; оформлення через CSS
+                (<code>border</code>, <code>border-collapse</code>, <code>padding</code>).</li>
+        </ol>
+    </div>
+
+</div>
+</body>
+</html>

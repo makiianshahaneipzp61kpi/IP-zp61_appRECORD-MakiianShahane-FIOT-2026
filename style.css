@@ -1,0 +1,109 @@
+/* ===== Змінні ===== */
+:root {
+    --line: #333;
+    --hover: #eee;
+}
+
+/* ===== Загальне ===== */
+body {
+    margin: 0;
+    font-family: "Times New Roman", Times, serif;
+    color: #111;
+    background: #fff;
+}
+
+.page { max-width: 1100px; margin: 0 auto; padding: 16px 24px 40px; }
+
+/* Кнопки (меню та лабораторні) — чорні, без підкреслення; решта посилань синіх за замовчуванням */
+.labs a, .menu a { color: #111; text-decoration: none; }
+
+.content a { color: #1a5fd0; }
+.content a:hover { color: #0b3d91; }
+
+/* ===== Шапка ===== */
+.top { display: flex; justify-content: space-between; gap: 16px; }
+.title { flex: 1; text-align: center; }
+.title h1 { font-size: 20px; text-transform: uppercase; }
+.title p { font-weight: bold; }
+
+.photo {
+    width: 120px;
+    height: 60px;
+    border: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ===== Кнопки лабораторних ===== */
+.labs { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+
+.labs a {
+    flex: 1 1 90px;
+    padding: 8px 4px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.labs a:hover { background: var(--hover); }
+.labs a.active, .labs a.active:hover { background: #ff0; }
+
+/* ===== Меню та вміст ===== */
+.layout { display: flex; gap: 20px; align-items: flex-start; }
+
+.menu { width: 260px; display: flex; flex-direction: column; gap: 14px; }
+
+.menu a {
+    padding: 12px 18px;
+    border: 1px solid var(--line);
+    border-radius: 40px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.menu a.sub { margin-left: 40px; padding: 9px 12px; }
+.menu a:hover { background: var(--hover); }
+
+.content {
+    flex: 1;
+    min-width: 0;
+    min-height: 340px;
+    padding: 16px 24px;
+    border: 1px solid var(--line);
+}
+
+.content h2 { margin-top: 0; font-size: 20px; }
+.content h3 { font-size: 16px; }
+
+/* Показуємо лише обраний розділ (без JavaScript) */
+.content section { display: none; scroll-margin-top: 3000px; }
+.content section:target { display: block; }
+.content:not(:has(section:target)) section:first-child { display: block; }
+
+/* ===== Код та iframe ===== */
+pre {
+    padding: 12px;
+    background: #f6f6f6;
+    border: 1px solid #ddd;
+    overflow: auto;
+    max-height: 460px;
+    font-size: 13px;
+}
+
+iframe { width: 100%; height: 560px; border: 1px solid #aaa; }
+
+/* ===== Контрольні питання ===== */
+.questions { max-width: 800px; margin: 48px auto 0; }
+.questions h2 { text-align: center; }
+.questions li { margin-bottom: 12px; }
+
+/* ===== Адаптивність ===== */
+@media (max-width: 800px) {
+    .layout, .top { flex-direction: column; }
+    .menu { width: 100%; }
+}
